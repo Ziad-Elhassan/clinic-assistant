@@ -27,4 +27,5 @@
 - نسلّم لينك الـ repo في الفورم.
 
 ## أول خطوة للشات الجاي
-- اقرا صفحة Session 1 من Notion (بالكونيكتور) وابدأ التنفيذ جوه `E:\AI training`.
+- زياد يحط مفتاح `Gemini` في `.env` ويشغّل `uv run ask.py` (Session 1 كودها جاهز، انظر `PROGRESS_LOG.md` مدخل [4]).
+- بعدها نقفل Session 1 ونبدأ Session 2 (صفحة Notion: https://app.notion.com/p/587cc6d53dc882c29feb0106dc3605bc).
