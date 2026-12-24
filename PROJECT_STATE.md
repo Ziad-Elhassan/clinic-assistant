@@ -7,6 +7,7 @@
 - الـ repo بتاع زياد (public): https://github.com/Ziad-Elhassan/clinic-assistant
 - فورم التسليم: https://forms.gle/SGj5zU3s728waphK9 (لسه ماتسلّمش)
 - ملخص الطلب: `REQUIREMENTS.md`، وسجل الخطوات: `PROGRESS_LOG.md`
+- الخطة ونسب الإنجاز لكل Session: `PLAN.md` (الإنجاز الحالي 0% من الكود). تصحيح: `Docker` مطلوب من Session 5.
 - Notion المعيد: https://app.notion.com/p/Applied-AI-Engineering-with-Python-80dcc6d53dc883ac9e6f01ec51528e52
 - نسخة مرجعية من كود المعيد (برّا الـ repo): `E:\_ref-clinic-assistant`
 
