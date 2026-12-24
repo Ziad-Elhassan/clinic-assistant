@@ -2,7 +2,7 @@ import os
 import time
 
 from dotenv import load_dotenv
-from openai import OpenAI
+from openai import APIError, OpenAI
 
 # Read the settings from the .env file
 load_dotenv()
@@ -36,7 +36,13 @@ def ask(question, context=None):
     messages.append({"role": "user", "content": question})
 
     start = time.time()
-    response = client.chat.completions.create(model=MODEL, messages=messages)
+    try:
+        response = client.chat.completions.create(model=MODEL, messages=messages)
+    except APIError as error:
+        # One failed attempt (503 busy, 429 rate limit) must not stop the others
+        print("FAILED after", round(time.time() - start, 1), "seconds:", error)
+        print("-" * 60)
+        return
     seconds = time.time() - start
 
     print("Answer:", response.choices[0].message.content)
